@@ -12,7 +12,7 @@ There are several key benefits of using an API for your project. APIs can help y
 ### Level One: 
 → Instructions shown below.
 ### Level Two: 
-→ A hands-on API ques­t to practice fetching data, parsing responses, and displaying information from an external service. You can accept the assignment <a href="https://classroom.github.com/a/6zvc_FYg" target="_blank" rel="noopener noreferrer"><u>here</u></a>. 
+→ A hands-on API quest to practice fetching data, parsing responses, and displaying information from an external service. You can accept the assignment <a href="https://classroom.github.com/a/6zvc_FYg" target="_blank" rel="noopener noreferrer"><u>here</u></a>. 
 ### Level Three: 
 → Creating your own project. The instructions can be found <a href="https://github.com/BU-Spark-Learning-Ambassadors/API-level-3" target="_blank" rel="noopener noreferrer"><u>here</u></a>.
 
@@ -253,7 +253,7 @@ would request weather information in this general format:
 
 GET/weather/London. Path parameters are best used for identifying
 specific collections in an API URL whereas query parameters allow for
-multiple filterings.
+multiple filters.
 
 ## NOW WHAT?
 

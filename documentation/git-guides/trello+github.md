@@ -45,17 +45,17 @@ The are two major steps
 
 - Update tokens in github organization.
 
-  Once you've secured the the api keys from trello, add them to Github. To do so, click on the Settings tab from the Github repository page. Set these variables in 'Secrets and variables'.
+  Once you've secured the api keys from trello, add them to Github. To do so, click on the Settings tab from the Github repository page. Set these variables in 'Secrets and variables'.
 
   - TRELLO_KEY
   - TRELLO_TOKEN
   - TRELLO_BOARD : the board id you copied earlier
 
-  ![screnshot of github secrets](assets/github-secrets.png)
+  ![screenshot of github secrets](assets/github-secrets.png)
 
 - Add action workflow file.
 
-  For a particular repo to run the github action, it must have the action defined in a yaml file in it's .github/worflows folder. See [an example here](https://github.com/BU-Spark/se-computerized-mapping-visual-fields/blob/dev/.github/workflows/trello.yml)
+  For a particular repo to run the github action, it must have the action defined in a yaml file in its .github/workflows folder. See [an example here](https://github.com/BU-Spark/se-computerized-mapping-visual-fields/blob/dev/.github/workflows/trello.yml)
 
   - check the readme of [sync-with-trello](https://github.com/mannyakosah/sync-with-trello) for available options.
 
@@ -67,7 +67,7 @@ Once the github is set up for repo, developers can link a trello card to their g
   ![screenshot of trello id in url](assets/trello-id-in-url.png)
   In the image shown, the id is jU1YAukd .
 
-- Include the id in your Github branch name with a preceeding '#'. for eg;
+- Include the id in your Github branch name with a preceding '#'. for eg;
 
   - mannyakosah/add-save-feature-#w8RWQ59F
   - danieloh/make-canvas-dynamic#RWObTE6d

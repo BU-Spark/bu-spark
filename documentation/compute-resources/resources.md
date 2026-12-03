@@ -32,7 +32,7 @@ If you just need to deploy your static website Github pages is the simplest opti
 
 ## Shared Computing Cluster (SCC)
 
-The SCC is a service offered by BU that gives you access to a GPUs and CPUs for running long running tasks such as machine learning or other data intensive projects. Want to know more about the SCC? Check out [their site](https://scc-ondemand.bu.edu/pun/sys/dashboard) and [their docs](https://www.bu.edu/tech/support/research/system-usage/connect-scc/scc-ondemand/).
+The SCC is a service offered by BU that gives you access to GPUs and CPUs for running long running tasks such as machine learning or other data intensive projects. Want to know more about the SCC? Check out [their site](https://scc-ondemand.bu.edu/pun/sys/dashboard) and [their docs](https://www.bu.edu/tech/support/research/system-usage/connect-scc/scc-ondemand/).
 
 For Data Science and Machine Learning related projects, this is the preferred environment.
 
@@ -48,7 +48,7 @@ The need to host your website is common and needed by almost all projects. We ha
 
 If you need to host your API for a Spark! project you can and should do so on a Spark! owned account. Below is a list of options for hosting your API.
 
-1. Google Cloud Platform -- GCP offers everything needed to host an API. Including severless, containzered and traditional APIs. 
+1. Google Cloud Platform -- GCP offers everything needed to host an API. Including serverless, containerized and traditional APIs. 
 2. Something else -- In special cases we will approve something else. Reach out if you don't think your project will work on one of the other options.
 
 ## Other
