@@ -13,7 +13,7 @@ Follow these instructions and the example of `./coding-quests/react.md` for how 
 
 ## Step 1: Duplicate `./coding-quests/react.md`
 
-Create a new file in `./coding-quests` and name it the name of your technology with no spaces and all lowercases
+Create a new file in `./coding-quests` and name it the name of your technology with no spaces and all lowercase
 
 ## Step 2: Fix the Header Metadata for your new Coding Quest Page
 
@@ -26,7 +26,7 @@ Change the following things to comply with Jekyll standards and properly name yo
 
 You need to change the following from the `react.md` copy:
 
-1. Title at the top (`# <tecnology>`)
+1. Title at the top (`# <technology>`)
 2. Summary of the technology underneath the Title
 3. The urls / content in all of the levels
    - Level 1
@@ -42,7 +42,7 @@ You need to change the following from the `react.md` copy:
 
 Create a new folder in `./coding-quests` and name it `<technology>_pngs`. Inside of this folder add all the images you'd like to have on your Coding Quest Page, namely
 
-1. A photo of the technology (whether the actual logo or the non metalic badge icon)
+1. A photo of the technology (whether the actual logo or the non metallic badge icon)
 2. A photo of the bronze, silver, and gold badges able to be earned from completing each level
 
 ## Step 5: Swap out the Images
