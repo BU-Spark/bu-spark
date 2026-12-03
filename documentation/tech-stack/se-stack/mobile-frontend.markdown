@@ -26,7 +26,7 @@ Features:
 
 ### Getting Started
 
-Google provides excelent documentation and can be leveraged as your main source for documentation.
+Google provides excellent documentation and can be leveraged as your main source for documentation.
 
 - [Getting Started with Flutter](https://docs.flutter.dev/get-started)
 
@@ -42,5 +42,5 @@ This is an inherently opinionated and project driven choice but we recommend the
 2. [Provider](https://pub.dev/packages/provider) - Less features but easier to learn, superseded by RiverPod
 
 ### Resources:
-- [Flutter Archetecture](https://docs.flutter.dev/resources/architectural-overview)
+- [Flutter Architecture](https://docs.flutter.dev/resources/architectural-overview)
 - [Flutter Provider Architecture with Firebase](https://medium.com/flutter-community/flutter-provider-architecture-with-firebase-full-guide-by-building-a-working-crud-app-4824cec04e59)
