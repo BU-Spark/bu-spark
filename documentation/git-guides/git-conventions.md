@@ -74,9 +74,9 @@ $ git commit -m "commit message"
 ```
 
 ## Branches
-A `branch` is a new/separate version of the main repository. More technically, they are effectivly a pointer to a snapshot of your changes. 
+A `branch` is a new/separate version of the main repository. More technically, they are effectively a pointer to a snapshot of your changes. 
 
-When you want to add a new feature or fix a bug—no matter how big or how small—you spawn a new branch to encapsulate your changes. This makes it harder for unstable code to get merged into the main code base, and it gives you the chance to clean up your future's history before merging it into the main branch.
+When you want to add a new feature or fix a bug—no matter how big or how small—you spawn a new branch to encapsulate your changes. This makes it harder for unstable code to get merged into the main code base, and it gives you the chance to clean up your feature's history before merging it into the main branch.
 
 To list all branches and see which branch you are on:
 ``` shell
@@ -138,13 +138,13 @@ The pull request is more than just a notification—it’s a dedicated forum for
 
 ## Issues
 
-Think of issues like a todo list. An issue allows developers to document and track bugs, features, and other required changes to a repository. You can assign team members to issues so that everyone knows who is working on what. You can also attach a new branch or a pull request to issues, which will allow team members and clients to see what code cooresponds with what issue. You can also use issues as a forum for discussing a proposed feature—similar to a PR—before any code is written.
+Think of issues like a todo list. An issue allows developers to document and track bugs, features, and other required changes to a repository. You can assign team members to issues so that everyone knows who is working on what. You can also attach a new branch or a pull request to issues, which will allow team members and clients to see what code corresponds with what issue. You can also use issues as a forum for discussing a proposed feature—similar to a PR—before any code is written.
 
 ![Issues](./images/issue.png)
 
 
 # Best Practices
-You've made it to the end. You know enough to use Git and GitHub effectively, but lets take a look at some best practices so you can make the most of your new knoledge.
+You've made it to the end. You know enough to use Git and GitHub effectively, but let's take a look at some best practices so you can make the most of your new knowledge.
 
 ## Branching
 We are back to branching. I cannot stress this enough:
@@ -166,7 +166,7 @@ After your dev branch has gotten to a point where your team would be comfortable
 3. I'll fix our big problem then create a PR from `bugfix_memory-leak` into `dev`
 4. I'll get at least one team member/maintainer to review my changes
 5. I'll merge my changes into dev
-6. Much later, after my team is happy with the state of the project and all the progress made, we will decide its time to merge our `dev` branch into `main`. We get many reviews from team members and maintainers, then merge our PR.
+6. Much later, after my team is happy with the state of the project and all the progress made, we will decide it's time to merge our `dev` branch into `main`. We get many reviews from team members and maintainers, then merge our PR.
 
 ## Branch Naming Strategy
 To ensure a well-structured repository, follow this branch naming strategy:
