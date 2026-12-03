@@ -9,7 +9,7 @@ nav_order: 3
 
 # Backend 
 
-The backend of each project can be built using one of the combinations below. Severless provides the fastest time to run but does not enable as much customization as other options.
+The backend of each project can be built using one of the combinations below. Serverless provides the fastest time to run but does not enable as much customization as other options.
 ## Google Firebase 
 Firebase provides a pre-configured backend hosted and run by Google. Easy to learn and use. 
 
